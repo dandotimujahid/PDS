@@ -1,6 +1,11 @@
 # Changelog
 All notable changes to this project will be documented in this file.
 
+## v1.7.8
+## Enhancements
+-- Updated Data files
+-- Updated faq.html
+
 ## v1.7.7
 ## Enhancements
 -- Updated Data files
